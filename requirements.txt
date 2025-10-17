@@ -1,0 +1,10 @@
+numpy
+opencv-python
+matplotlib
+torch
+torchvision
+torchaudio
+pytorchvideo
+scikit-learn
+tqdm
+
